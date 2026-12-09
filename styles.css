@@ -642,6 +642,43 @@ body.dark .project-icon {
   font-size: 0.9rem;
 }
 
+/* featured project cards */
+.project-card + .project-card {
+  margin-top: 1.8rem;
+}
+
+.project-description {
+  max-width: 900px;
+  line-height: 1.7;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.15rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.8;
+  margin: 0.8rem 0 1rem;
+}
+
+.project-tech span {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.project-highlights {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 0.92rem;
+}
+
+.project-highlights li {
+  margin-bottom: 0.35rem;
+}
+
 /* experience cards */
 .exp-card {
   background: var(--card-bg);
